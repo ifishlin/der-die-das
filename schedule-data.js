@@ -8862,5 +8862,1300 @@ const SCHEDULE = [
     ]
    }
   ]
+ },
+ {
+  "date": "2026-12-07",
+  "label": "Montag, 7. Dezember",
+  "zh": "週一 12/07",
+  "items": [
+   {
+    "color": "red",
+    "title": "Adventssingen · Lernwerkstatt",
+    "zh": "將臨期唱歌，然後學習工坊",
+    "original": "Adventssingen und danach Lernwerkstatt.",
+    "originalZh": "將臨期唱歌，之後是學習工坊。",
+    "originalGram": [
+     "das Adventssingen = 將臨期一起唱歌（動詞 singen 當名詞用，大寫，中性）。",
+     "danach = 之後。整句沒有動詞，是課表的簡短寫法。",
+     "星期五的課表寫「montägliche Singen」，所以將臨期每個星期一應該都會一起唱歌。"
+    ],
+    "originalAudio": "audio/sched/d1207_0_orig.mp3",
+    "titleAudio": "audio/sched/d1207_0_title.mp3",
+    "lines": [
+     {
+      "de": "Am Montag singen alle zusammen Adventslieder.",
+      "zh": "星期一大家一起唱將臨期的歌。",
+      "gram": [
+       "Am Montag 放句首，動詞排第二：singen alle。"
+      ],
+      "audio": "audio/sched/d1207_0_0.mp3"
+     },
+     {
+      "de": "Danach gehen wir in die Lernwerkstatt.",
+      "zh": "之後我們去學習工坊。",
+      "gram": [
+       "in die + 第4格：去到那裡（有方向）。"
+      ],
+      "audio": "audio/sched/d1207_0_1.mp3"
+     }
+    ],
+    "words": [
+     {
+      "de": "das Adventssingen",
+      "zh": "將臨期一起唱歌",
+      "ipa": "atˈvɛntsˌzɪŋən",
+      "composed": true,
+      "note": "Advent + singen",
+      "audio": "audio/sched/w_das_adventssingen.mp3"
+     },
+     {
+      "de": "danach",
+      "zh": "之後",
+      "ipa": "daˈnaːx",
+      "composed": false,
+      "note": "",
+      "audio": "audio/sched/w_danach.mp3"
+     },
+     {
+      "de": "die Lernwerkstatt",
+      "zh": "學習工坊",
+      "ipa": "ˈlɛʁnˌvɛʁkʃtat",
+      "composed": true,
+      "note": "Lern = 學習，Werkstatt = 工坊",
+      "audio": "audio/sched/w_die_lernwerkstatt.mp3"
+     }
+    ]
+   },
+   {
+    "color": "blue",
+    "title": "Wochenende · Zahlzerlegung · Plusrechnen · Nikolaus",
+    "zh": "聊週末 · 拆數 · 加法 · 聖尼古拉斯來了",
+    "original": "Wir erzählen uns vom Wochenende und machen weiter mit der Zahlzerlegung und dem Plusrechnen.Heute kommt auch noch der Nikolaus.",
+    "originalZh": "我們互相講週末的事，繼續練習拆數和加法。今天聖尼古拉斯也會來。",
+    "originalGram": [
+     "vom = von dem。machen weiter mit + 第3格：der Zahlzerlegung（陰性）、dem Plusrechnen（中性）。",
+     "das Plusrechnen = 加法（plus + rechnen，動詞當名詞用，大寫）。",
+     "Heute 放句首，動詞排第二：kommt。auch noch = 還、另外還有。原文句點後面沒有空格，照抄。",
+     "上週五說的「Am Montag kommt der Nikolaus」就是今天 12/7。"
+    ],
+    "originalAudio": "audio/sched/d1207_1_orig.mp3",
+    "titleAudio": "audio/sched/d1207_1_title.mp3",
+    "lines": [
+     {
+      "de": "Drei plus vier ist sieben.",
+      "zh": "3 加 4 等於 7。",
+      "gram": [
+       "plus = 加。ist = 等於。"
+      ],
+      "audio": "audio/sched/d1207_1_0.mp3"
+     },
+     {
+      "de": "Der Nikolaus bringt den Kindern kleine Geschenke.",
+      "zh": "聖尼古拉斯帶小禮物給孩子們。",
+      "gram": [
+       "bringen + 第3格（給誰：den Kindern）+ 第4格（什麼：kleine Geschenke）。"
+      ],
+      "audio": "audio/sched/d1207_1_1.mp3"
+     }
+    ],
+    "words": [
+     {
+      "de": "das Plusrechnen",
+      "zh": "加法",
+      "ipa": "ˈplʊsˌʁɛçnən",
+      "composed": true,
+      "note": "plus = 加，rechnen = 計算",
+      "audio": "audio/sched/w_das_plusrechnen.mp3"
+     },
+     {
+      "de": "die Zahlzerlegung",
+      "zh": "拆數（把數字分成兩部分）",
+      "ipa": "ˈtsaːltsɛɐ̯ˌleːɡʊŋ",
+      "composed": true,
+      "note": "Zahl = 數字，Zerlegung = 拆開",
+      "audio": "audio/sched/w_die_zahlzerlegung.mp3"
+     },
+     {
+      "de": "der Nikolaus",
+      "zh": "聖尼古拉斯",
+      "ipa": "ˈnɪkolaʊ̯s",
+      "composed": false,
+      "note": "",
+      "audio": "audio/sched/w_der_nikolaus.mp3"
+     },
+     {
+      "de": "das Geschenk",
+      "zh": "禮物",
+      "ipa": "ɡəˈʃɛŋk",
+      "composed": false,
+      "note": "複數 die Geschenke",
+      "audio": "audio/sched/w_das_geschenk.mp3"
+     }
+    ]
+   },
+   {
+    "color": "red",
+    "title": "Wiederholung Buchstaben · Lerntheke",
+    "zh": "複習學過的字母（讀和寫）· 學習檯",
+    "original": "Wiederholung des Lesens und Schreibens der bekannten Buchstaben. Lerntheke",
+    "originalZh": "複習讀和寫已經學過的字母。學習檯。",
+    "originalGram": [
+     "die Wiederholung = 複習。des Lesens und Schreibens：中性第2格，加 -s（「讀和寫的」）。",
+     "der bekannten Buchstaben：複數第2格（「已經認識的字母的」）。bekannt = 認識的、熟悉的。",
+     "最後的 Lerntheke 單獨一個字，表示用學習檯來練。"
+    ],
+    "originalAudio": "audio/sched/d1207_2_orig.mp3",
+    "titleAudio": "audio/sched/d1207_2_title.mp3",
+    "lines": [
+     {
+      "de": "Wir lesen und schreiben alle Buchstaben noch einmal.",
+      "zh": "我們把所有字母再讀一次、寫一次。",
+      "gram": [
+       "noch einmal = 再一次。"
+      ],
+      "audio": "audio/sched/d1207_2_0.mp3"
+     },
+     {
+      "de": "Welche Buchstaben kennst du schon?",
+      "zh": "你已經認識哪些字母了？",
+      "gram": [
+       "welche = 哪些（複數）。schon = 已經。"
+      ],
+      "audio": "audio/sched/d1207_2_1.mp3"
+     }
+    ],
+    "words": [
+     {
+      "de": "die Wiederholung",
+      "zh": "複習",
+      "ipa": "ˌviːdɐˈhoːlʊŋ",
+      "composed": false,
+      "note": "",
+      "audio": "audio/sched/w_die_wiederholung.mp3"
+     },
+     {
+      "de": "bekannt",
+      "zh": "認識的、熟悉的",
+      "ipa": "bəˈkant",
+      "composed": false,
+      "note": "",
+      "audio": "audio/sched/w_bekannt.mp3"
+     },
+     {
+      "de": "die Lerntheke",
+      "zh": "學習檯",
+      "ipa": "ˈlɛʁnˌteːkə",
+      "composed": true,
+      "note": "Lern = 學習，Theke = 櫃檯",
+      "audio": "audio/sched/w_die_lerntheke.mp3"
+     }
+    ]
+   },
+   {
+    "color": "green",
+    "title": "Helle und dunkle Kleidung",
+    "zh": "冬天穿淺色和深色的衣服",
+    "original": "Helle und dunkle Kleidung im Winter.",
+    "originalZh": "冬天的淺色和深色衣服。",
+    "originalGram": [
+     "hell = 淺色、亮；dunkel = 深色、暗。放在名詞前要加字尾：helle、dunkle（dunkel 去掉 e 再加 -e）。",
+     "die Kleidung = 衣服（不可數，陰性）。im Winter：im = in dem。整句沒有動詞，是課表的簡短寫法。",
+     "我推測是常識課在講：天黑得早，穿淺色衣服或反光條，車子比較容易看到你。"
+    ],
+    "originalAudio": "audio/sched/d1207_3_orig.mp3",
+    "titleAudio": "audio/sched/d1207_3_title.mp3",
+    "lines": [
+     {
+      "de": "Im Winter ist es früh dunkel.",
+      "zh": "冬天天黑得早。",
+      "gram": [
+       "Im Winter 放句首，動詞排第二：ist es。"
+      ],
+      "audio": "audio/sched/d1207_3_0.mp3"
+     },
+     {
+      "de": "Mit heller Kleidung sehen dich die Autos besser.",
+      "zh": "穿淺色衣服，車子比較看得到你。",
+      "gram": [
+       "mit heller Kleidung：mit + 第3格，沒有冠詞時形容詞加 -er。",
+       "dich = 你（第4格）。"
+      ],
+      "audio": "audio/sched/d1207_3_1.mp3"
+     },
+     {
+      "de": "Dunkle Kleidung sieht man im Dunkeln schlecht.",
+      "zh": "深色衣服在暗處很難看清楚。",
+      "gram": [
+       "im Dunkeln = 在暗處（形容詞當名詞用，大寫）。",
+       "man = 人們、大家。"
+      ],
+      "audio": "audio/sched/d1207_3_2.mp3"
+     }
+    ],
+    "words": [
+     {
+      "de": "hell",
+      "zh": "淺色的、亮的",
+      "ipa": "hɛl",
+      "composed": false,
+      "note": "",
+      "audio": "audio/sched/w_hell.mp3"
+     },
+     {
+      "de": "dunkel",
+      "zh": "深色的、暗的",
+      "ipa": "ˈdʊŋkl̩",
+      "composed": false,
+      "note": "",
+      "audio": "audio/sched/w_dunkel.mp3"
+     },
+     {
+      "de": "die Kleidung",
+      "zh": "衣服",
+      "ipa": "ˈklaɪ̯dʊŋ",
+      "composed": false,
+      "note": "",
+      "audio": "audio/sched/w_die_kleidung.mp3"
+     },
+     {
+      "de": "der Winter",
+      "zh": "冬天",
+      "ipa": "ˈvɪntɐ",
+      "composed": false,
+      "note": "",
+      "audio": "audio/sched/w_der_winter.mp3"
+     },
+     {
+      "de": "der Reflektor",
+      "zh": "反光片",
+      "ipa": "ʁeˈflɛktoːɐ̯",
+      "composed": false,
+      "note": "",
+      "audio": "audio/sched/w_der_reflektor.mp3"
+     }
+    ]
+   },
+   {
+    "color": "white",
+    "title": "Hausaufgaben",
+    "zh": "回家作業",
+    "original": "Hausaufgaben:",
+    "originalZh": "回家作業：（欄位目前是空的）",
+    "originalGram": [
+     "只有「Hausaufgaben」，是欄位標題：後面本來要填內容。",
+     "Hausaufgabe（單數）→ Hausaufgaben（複數，字尾加 -n）。"
+    ],
+    "originalAudio": "audio/sched/d1207_4_orig.mp3",
+    "titleAudio": "audio/sched/d1207_4_title.mp3",
+    "lines": [
+     {
+      "de": "Bei den Hausaufgaben steht noch nichts im Plan.",
+      "zh": "行程表上回家作業那一欄還沒有寫。",
+      "gram": [
+       "Bei den Hausaufgaben：bei + 第3格；複數的冠詞 die 變成 den。意思是「關於回家作業」。",
+       "Bei … 放在句首，動詞排第二：steht。stehen 在這裡是「寫著」。",
+       "noch nichts = 還沒有任何東西。im = in dem（在…裡面）：im Plan = 在行程表上。"
+      ],
+      "audio": "audio/sched/d1207_4_0.mp3"
+     },
+     {
+      "de": "Schau am Abend noch einmal nach.",
+      "zh": "晚上再看一次。",
+      "gram": [
+       "命令句（對 du）：schauen → schau。nachschauen 是可分動詞：nach 移到句尾。",
+       "am Abend = an dem Abend（在晚上，說時間用 am）。",
+       "noch einmal = 再一次。"
+      ],
+      "audio": "audio/sched/d1207_4_1.mp3"
+     }
+    ],
+    "words": [
+     {
+      "de": "die Hausaufgaben",
+      "zh": "回家作業（複數）",
+      "ipa": "ˈhaʊ̯sʔaʊ̯fˌɡaːbn̩",
+      "composed": false,
+      "note": "",
+      "audio": "audio/sched/w_die_hausaufgaben.mp3"
+     },
+     {
+      "de": "der Plan",
+      "zh": "計畫、行程表",
+      "ipa": "plaːn",
+      "composed": false,
+      "note": "",
+      "audio": "audio/sched/w_der_plan.mp3"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-12-08",
+  "label": "Dienstag, 8. Dezember",
+  "zh": "週二 12/08",
+  "items": [
+   {
+    "color": "red",
+    "title": "Lernwerkstatt",
+    "zh": "學習工坊（自己選作業的學習時間）",
+    "original": "Lernwerkstatt",
+    "originalZh": "學習工坊。",
+    "originalGram": [
+     "只有一個名詞，是課表上的時段名稱，沒有動詞。",
+     "Lernwerkstatt = Lern（學習）+ Werkstatt（工坊）。這個時段的做法請以老師說明為準，我猜是在不同的作業站自己選作業做。"
+    ],
+    "originalAudio": "audio/sched/d1208_0_orig.mp3",
+    "titleAudio": "audio/sched/d1208_0_title.mp3",
+    "lines": [
+     {
+      "de": "In der Lernwerkstatt arbeitest du an verschiedenen Aufgaben.",
+      "zh": "在學習工坊，你做各種不同的作業。",
+      "gram": [
+       "in der Lernwerkstatt：in + 第3格表示地點（die → der）。",
+       "arbeiten an + 第3格 = 做、處理（某項工作）。arbeitest：du 的形態，字尾 -est。",
+       "verschiedenen Aufgaben：複數第3格，形容詞加 -en。"
+      ],
+      "audio": "audio/sched/d1208_0_0.mp3"
+     },
+     {
+      "de": "Du suchst dir selbst aus, womit du anfängst.",
+      "zh": "你自己挑要從哪一個開始。",
+      "gram": [
+       "aussuchen 是可分動詞：suchst … aus。dir = 給你自己（第3格），表示「自己選給自己」。",
+       "womit du anfängst：從句，動詞放最後（anfangen 在從句裡不分開）。womit = 用什麼、從什麼。",
+       "anfangen → du fängst an（a 變 ä）。"
+      ],
+      "audio": "audio/sched/d1208_0_1.mp3"
+     }
+    ],
+    "words": [
+     {
+      "de": "die Lernwerkstatt",
+      "zh": "學習工坊",
+      "ipa": "ˈlɛʁnˌvɛʁkʃtat",
+      "composed": true,
+      "note": "Lern = 學習，Werkstatt = 工坊",
+      "audio": "audio/sched/w_die_lernwerkstatt.mp3"
+     },
+     {
+      "de": "die Aufgabe",
+      "zh": "任務、作業",
+      "ipa": "ˈaʊ̯fˌɡaːbə",
+      "composed": false,
+      "note": "",
+      "audio": "audio/sched/w_die_aufgabe.mp3"
+     },
+     {
+      "de": "aussuchen",
+      "zh": "挑選",
+      "ipa": "ˈaʊ̯sˌzuːxn̩",
+      "composed": false,
+      "note": "",
+      "audio": "audio/sched/w_aussuchen.mp3"
+     },
+     {
+      "de": "selbst",
+      "zh": "自己",
+      "ipa": "zɛlpst",
+      "composed": false,
+      "note": "",
+      "audio": "audio/sched/w_selbst.mp3"
+     }
+    ]
+   },
+   {
+    "color": "blue",
+    "title": "Lerntheke Zahlenraum bis 10 · Lies-Mal",
+    "zh": "10 以內的數學檯 · Lies-Mal 讀題練習",
+    "original": "Lerntheke im Zahlenraum bis 10 und Lies – Mal–Übungen.",
+    "originalZh": "10 以內數字的學習檯，還有 Lies-Mal 練習。",
+    "originalGram": [
+     "der Zahlenraum bis 10 = 0 到 10 的數字範圍。im = in dem。",
+     "Lies-Mal：lies = 讀（lesen 對 du 的命令式），mal = 畫（malen 對 du 的命令式）。我推測是「讀一句話，照著畫出來」的練習本。",
+     "die Übung → die Übungen（練習）。"
+    ],
+    "originalAudio": "audio/sched/d1208_1_orig.mp3",
+    "titleAudio": "audio/sched/d1208_1_title.mp3",
+    "lines": [
+     {
+      "de": "Lies den Satz und mal das Bild.",
+      "zh": "讀這句話，然後畫出圖來。",
+      "gram": [
+       "lesen → lies（e 變 ie）；malen → mal。都是對 du 的命令式。"
+      ],
+      "audio": "audio/sched/d1208_1_0.mp3"
+     },
+     {
+      "de": "Male drei rote Äpfel.",
+      "zh": "畫三顆紅蘋果。",
+      "gram": [
+       "der Apfel → die Äpfel（複數 a 變 ä）。"
+      ],
+      "audio": "audio/sched/d1208_1_1.mp3"
+     }
+    ],
+    "words": [
+     {
+      "de": "der Zahlenraum",
+      "zh": "數字範圍",
+      "ipa": "ˈtsaːlənˌʁaʊ̯m",
+      "composed": true,
+      "note": "Zahlen = 數字，Raum = 空間",
+      "audio": "audio/sched/w_der_zahlenraum.mp3"
+     },
+     {
+      "de": "die Übung",
+      "zh": "練習",
+      "ipa": "ˈyːbʊŋ",
+      "composed": false,
+      "note": "",
+      "audio": "audio/sched/w_die_uebung.mp3"
+     },
+     {
+      "de": "lesen",
+      "zh": "讀",
+      "ipa": "ˈleːzn̩",
+      "composed": false,
+      "note": "",
+      "audio": "audio/sched/w_lesen.mp3"
+     },
+     {
+      "de": "malen",
+      "zh": "畫畫",
+      "ipa": "ˈmaːlən",
+      "composed": false,
+      "note": "",
+      "audio": "audio/sched/w_malen.mp3"
+     }
+    ]
+   },
+   {
+    "color": "white",
+    "title": "Hausaufgaben",
+    "zh": "回家作業",
+    "original": "Hausaufgaben:",
+    "originalZh": "回家作業：（欄位目前是空的）",
+    "originalGram": [
+     "只有「Hausaufgaben」，是欄位標題：後面本來要填內容。",
+     "Hausaufgabe（單數）→ Hausaufgaben（複數，字尾加 -n）。"
+    ],
+    "originalAudio": "audio/sched/d1208_2_orig.mp3",
+    "titleAudio": "audio/sched/d1208_2_title.mp3",
+    "lines": [
+     {
+      "de": "Bei den Hausaufgaben steht noch nichts im Plan.",
+      "zh": "行程表上回家作業那一欄還沒有寫。",
+      "gram": [
+       "Bei den Hausaufgaben：bei + 第3格；複數的冠詞 die 變成 den。意思是「關於回家作業」。",
+       "Bei … 放在句首，動詞排第二：steht。stehen 在這裡是「寫著」。",
+       "noch nichts = 還沒有任何東西。im = in dem（在…裡面）：im Plan = 在行程表上。"
+      ],
+      "audio": "audio/sched/d1208_2_0.mp3"
+     },
+     {
+      "de": "Schau am Abend noch einmal nach.",
+      "zh": "晚上再看一次。",
+      "gram": [
+       "命令句（對 du）：schauen → schau。nachschauen 是可分動詞：nach 移到句尾。",
+       "am Abend = an dem Abend（在晚上，說時間用 am）。",
+       "noch einmal = 再一次。"
+      ],
+      "audio": "audio/sched/d1208_2_1.mp3"
+     }
+    ],
+    "words": [
+     {
+      "de": "die Hausaufgaben",
+      "zh": "回家作業（複數）",
+      "ipa": "ˈhaʊ̯sʔaʊ̯fˌɡaːbn̩",
+      "composed": false,
+      "note": "",
+      "audio": "audio/sched/w_die_hausaufgaben.mp3"
+     },
+     {
+      "de": "der Plan",
+      "zh": "計畫、行程表",
+      "ipa": "plaːn",
+      "composed": false,
+      "note": "",
+      "audio": "audio/sched/w_der_plan.mp3"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-12-09",
+  "label": "Mittwoch, 9. Dezember",
+  "zh": "週三 12/09",
+  "items": [
+   {
+    "color": "red",
+    "title": "Lernwerkstatt",
+    "zh": "學習工坊（自己選作業的學習時間）",
+    "original": "Lernwerkstatt",
+    "originalZh": "學習工坊。",
+    "originalGram": [
+     "只有一個名詞，是課表上的時段名稱，沒有動詞。",
+     "Lernwerkstatt = Lern（學習）+ Werkstatt（工坊）。這個時段的做法請以老師說明為準，我猜是在不同的作業站自己選作業做。"
+    ],
+    "originalAudio": "audio/sched/d1209_0_orig.mp3",
+    "titleAudio": "audio/sched/d1209_0_title.mp3",
+    "lines": [
+     {
+      "de": "In der Lernwerkstatt arbeitest du an verschiedenen Aufgaben.",
+      "zh": "在學習工坊，你做各種不同的作業。",
+      "gram": [
+       "in der Lernwerkstatt：in + 第3格表示地點（die → der）。",
+       "arbeiten an + 第3格 = 做、處理（某項工作）。arbeitest：du 的形態，字尾 -est。",
+       "verschiedenen Aufgaben：複數第3格，形容詞加 -en。"
+      ],
+      "audio": "audio/sched/d1209_0_0.mp3"
+     },
+     {
+      "de": "Du suchst dir selbst aus, womit du anfängst.",
+      "zh": "你自己挑要從哪一個開始。",
+      "gram": [
+       "aussuchen 是可分動詞：suchst … aus。dir = 給你自己（第3格），表示「自己選給自己」。",
+       "womit du anfängst：從句，動詞放最後（anfangen 在從句裡不分開）。womit = 用什麼、從什麼。",
+       "anfangen → du fängst an（a 變 ä）。"
+      ],
+      "audio": "audio/sched/d1209_0_1.mp3"
+     }
+    ],
+    "words": [
+     {
+      "de": "die Lernwerkstatt",
+      "zh": "學習工坊",
+      "ipa": "ˈlɛʁnˌvɛʁkʃtat",
+      "composed": true,
+      "note": "Lern = 學習，Werkstatt = 工坊",
+      "audio": "audio/sched/w_die_lernwerkstatt.mp3"
+     },
+     {
+      "de": "die Aufgabe",
+      "zh": "任務、作業",
+      "ipa": "ˈaʊ̯fˌɡaːbə",
+      "composed": false,
+      "note": "",
+      "audio": "audio/sched/w_die_aufgabe.mp3"
+     },
+     {
+      "de": "aussuchen",
+      "zh": "挑選",
+      "ipa": "ˈaʊ̯sˌzuːxn̩",
+      "composed": false,
+      "note": "",
+      "audio": "audio/sched/w_aussuchen.mp3"
+     },
+     {
+      "de": "selbst",
+      "zh": "自己",
+      "ipa": "zɛlpst",
+      "composed": false,
+      "note": "",
+      "audio": "audio/sched/w_selbst.mp3"
+     }
+    ]
+   },
+   {
+    "color": "blue",
+    "title": "größer und kleiner",
+    "zh": "介紹「大於 >」和「小於 <」",
+    "original": "Einführung größer< und >kleiner.",
+    "originalZh": "介紹「比較大」和「比較小」的符號。",
+    "originalGram": [
+     "die Einführung = 介紹、引入。größer = 比較大（groß 的比較級，o 變 ö）；kleiner = 比較小（klein + -er）。",
+     "原文寫「größer< und >kleiner」，符號的位置照抄。數學上 5 > 3 讀作「5 ist größer als 3」，3 < 5 讀作「3 ist kleiner als 5」。"
+    ],
+    "originalAudio": "audio/sched/d1209_1_orig.mp3",
+    "titleAudio": "audio/sched/d1209_1_title.mp3",
+    "lines": [
+     {
+      "de": "Fünf ist größer als drei.",
+      "zh": "5 比 3 大。",
+      "gram": [
+       "größer als = 比…大。"
+      ],
+      "audio": "audio/sched/d1209_1_0.mp3"
+     },
+     {
+      "de": "Zwei ist kleiner als acht.",
+      "zh": "2 比 8 小。",
+      "gram": [
+       "kleiner als = 比…小。"
+      ],
+      "audio": "audio/sched/d1209_1_1.mp3"
+     },
+     {
+      "de": "Das Krokodil frisst immer die größere Zahl.",
+      "zh": "鱷魚的嘴巴永遠朝向比較大的數字。",
+      "gram": [
+       "德國小學常用鱷魚嘴來記 > 和 <。fressen → es frisst（動物吃東西）。"
+      ],
+      "audio": "audio/sched/d1209_1_2.mp3"
+     }
+    ],
+    "words": [
+     {
+      "de": "größer",
+      "zh": "比較大",
+      "ipa": "ˈɡʁøːsɐ",
+      "composed": false,
+      "note": "",
+      "audio": "audio/sched/w_groesser.mp3"
+     },
+     {
+      "de": "kleiner",
+      "zh": "比較小",
+      "ipa": "ˈklaɪ̯nɐ",
+      "composed": false,
+      "note": "",
+      "audio": "audio/sched/w_kleiner.mp3"
+     },
+     {
+      "de": "die Einführung",
+      "zh": "介紹、引入",
+      "ipa": "ˈaɪ̯nˌfyːʁʊŋ",
+      "composed": false,
+      "note": "",
+      "audio": "audio/sched/w_die_einfuehrung.mp3"
+     },
+     {
+      "de": "das Krokodil",
+      "zh": "鱷魚",
+      "ipa": "kʁokoˈdiːl",
+      "composed": false,
+      "note": "",
+      "audio": "audio/sched/w_das_krokodil.mp3"
+     }
+    ]
+   },
+   {
+    "color": "pink",
+    "title": "Kunst",
+    "zh": "美術課（Scheldt 老師）",
+    "original": "Kunst mit Frau Scheldt.",
+    "originalZh": "美術課，老師是 Scheldt 女士。",
+    "originalGram": [
+     "Kunst = 美術（科目名稱，不加冠詞）。",
+     "mit Frau Scheldt：mit + 第3格；名字前面的 Frau 不變。",
+     "整句沒有動詞，是課表的簡短寫法。"
+    ],
+    "originalAudio": "audio/sched/d1209_2_orig.mp3",
+    "titleAudio": "audio/sched/d1209_2_title.mp3",
+    "lines": [
+     {
+      "de": "Wir haben Kunst.",
+      "zh": "我們有美術課。",
+      "gram": [
+       "haben = wir 的現在式。科目名稱（Kunst）前面不加冠詞。"
+      ],
+      "audio": "audio/sched/d1209_2_0.mp3"
+     },
+     {
+      "de": "Die Lehrerin heißt Frau Scheldt.",
+      "zh": "老師叫做 Scheldt 女士。",
+      "gram": [
+       "die Lehrerin = 女老師（陰性）。",
+       "heißen = 叫做。Frau + 姓 = 某某女士。"
+      ],
+      "audio": "audio/sched/d1209_2_1.mp3"
+     }
+    ],
+    "words": [
+     {
+      "de": "die Kunst",
+      "zh": "美術、藝術",
+      "ipa": "kʊnst",
+      "composed": false,
+      "note": "",
+      "audio": "audio/sched/w_die_kunst.mp3"
+     },
+     {
+      "de": "die Lehrerin",
+      "zh": "女老師",
+      "ipa": "ˈleːʁəʁɪn",
+      "composed": false,
+      "note": "",
+      "audio": "audio/sched/w_die_lehrerin.mp3"
+     }
+    ]
+   },
+   {
+    "color": "gray",
+    "title": "AG Soziale Spiele",
+    "zh": "社團：社交遊戲（Vesper 老師）",
+    "original": "AG Soziale Spiele mit Herrn Vesper.",
+    "originalZh": "社團「社交遊戲」，老師是 Vesper 先生。",
+    "originalGram": [
+     "AG = Arbeitsgemeinschaft（社團、小組活動）。",
+     "Soziale Spiele：複數，形容詞 sozial 加 -e。我猜是練習合作、輪流、遵守規則的遊戲。",
+     "mit Herrn Vesper：mit + 第3格；Herr 在第3格要變成 Herrn。"
+    ],
+    "originalAudio": "audio/sched/d1209_3_orig.mp3",
+    "titleAudio": "audio/sched/d1209_3_title.mp3",
+    "lines": [
+     {
+      "de": "In der AG spielen wir zusammen.",
+      "zh": "在社團裡我們一起玩。",
+      "gram": [
+       "die AG（陰性）→ in der AG（第3格）。"
+      ],
+      "audio": "audio/sched/d1209_3_0.mp3"
+     },
+     {
+      "de": "Wir warten, bis wir dran sind.",
+      "zh": "我們等到輪到自己。",
+      "gram": [
+       "warten = 等。bis = 直到，從句的動詞放最後：sind。",
+       "dran sein = 輪到（口語）。"
+      ],
+      "audio": "audio/sched/d1209_3_1.mp3"
+     },
+     {
+      "de": "Der Lehrer heißt Herr Vesper.",
+      "zh": "老師叫 Vesper 先生。",
+      "gram": [
+       "der Lehrer = 男老師。",
+       "主格用 Herr，第3、4格用 Herrn。"
+      ],
+      "audio": "audio/sched/d1209_3_2.mp3"
+     }
+    ],
+    "words": [
+     {
+      "de": "die AG",
+      "zh": "社團（Arbeitsgemeinschaft）",
+      "ipa": "aːˈɡeː",
+      "composed": true,
+      "note": "Arbeitsgemeinschaft 的縮寫",
+      "audio": "audio/sched/w_die_ag.mp3"
+     },
+     {
+      "de": "sozial",
+      "zh": "社交的、跟別人相處的",
+      "ipa": "zoˈtsi̯aːl",
+      "composed": false,
+      "note": "",
+      "audio": "audio/sched/w_sozial.mp3"
+     },
+     {
+      "de": "das Spiel",
+      "zh": "遊戲",
+      "ipa": "ʃpiːl",
+      "composed": false,
+      "note": "複數 die Spiele",
+      "audio": "audio/sched/w_das_spiel.mp3"
+     },
+     {
+      "de": "warten",
+      "zh": "等",
+      "ipa": "ˈvaʁtn̩",
+      "composed": false,
+      "note": "",
+      "audio": "audio/sched/w_warten.mp3"
+     },
+     {
+      "de": "der Lehrer",
+      "zh": "男老師",
+      "ipa": "ˈleːʁɐ",
+      "composed": false,
+      "note": "",
+      "audio": "audio/sched/w_der_lehrer.mp3"
+     }
+    ]
+   },
+   {
+    "color": "white",
+    "title": "Hausaufgaben",
+    "zh": "回家作業",
+    "original": "Hausaufgaben:",
+    "originalZh": "回家作業：（欄位目前是空的）",
+    "originalGram": [
+     "只有「Hausaufgaben」，是欄位標題：後面本來要填內容。",
+     "Hausaufgabe（單數）→ Hausaufgaben（複數，字尾加 -n）。"
+    ],
+    "originalAudio": "audio/sched/d1209_4_orig.mp3",
+    "titleAudio": "audio/sched/d1209_4_title.mp3",
+    "lines": [
+     {
+      "de": "Bei den Hausaufgaben steht noch nichts im Plan.",
+      "zh": "行程表上回家作業那一欄還沒有寫。",
+      "gram": [
+       "Bei den Hausaufgaben：bei + 第3格；複數的冠詞 die 變成 den。意思是「關於回家作業」。",
+       "Bei … 放在句首，動詞排第二：steht。stehen 在這裡是「寫著」。",
+       "noch nichts = 還沒有任何東西。im = in dem（在…裡面）：im Plan = 在行程表上。"
+      ],
+      "audio": "audio/sched/d1209_4_0.mp3"
+     },
+     {
+      "de": "Schau am Abend noch einmal nach.",
+      "zh": "晚上再看一次。",
+      "gram": [
+       "命令句（對 du）：schauen → schau。nachschauen 是可分動詞：nach 移到句尾。",
+       "am Abend = an dem Abend（在晚上，說時間用 am）。",
+       "noch einmal = 再一次。"
+      ],
+      "audio": "audio/sched/d1209_4_1.mp3"
+     }
+    ],
+    "words": [
+     {
+      "de": "die Hausaufgaben",
+      "zh": "回家作業（複數）",
+      "ipa": "ˈhaʊ̯sʔaʊ̯fˌɡaːbn̩",
+      "composed": false,
+      "note": "",
+      "audio": "audio/sched/w_die_hausaufgaben.mp3"
+     },
+     {
+      "de": "der Plan",
+      "zh": "計畫、行程表",
+      "ipa": "plaːn",
+      "composed": false,
+      "note": "",
+      "audio": "audio/sched/w_der_plan.mp3"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-12-10",
+  "label": "Donnerstag, 10. Dezember",
+  "zh": "週四 12/10",
+  "items": [
+   {
+    "color": "red",
+    "title": "Lernwerkstatt",
+    "zh": "學習工坊（自己選作業的學習時間）",
+    "original": "Lernwerkstatt",
+    "originalZh": "學習工坊。",
+    "originalGram": [
+     "只有一個名詞，是課表上的時段名稱，沒有動詞。",
+     "Lernwerkstatt = Lern（學習）+ Werkstatt（工坊）。這個時段的做法請以老師說明為準，我猜是在不同的作業站自己選作業做。"
+    ],
+    "originalAudio": "audio/sched/d1210_0_orig.mp3",
+    "titleAudio": "audio/sched/d1210_0_title.mp3",
+    "lines": [
+     {
+      "de": "In der Lernwerkstatt arbeitest du an verschiedenen Aufgaben.",
+      "zh": "在學習工坊，你做各種不同的作業。",
+      "gram": [
+       "in der Lernwerkstatt：in + 第3格表示地點（die → der）。",
+       "arbeiten an + 第3格 = 做、處理（某項工作）。arbeitest：du 的形態，字尾 -est。",
+       "verschiedenen Aufgaben：複數第3格，形容詞加 -en。"
+      ],
+      "audio": "audio/sched/d1210_0_0.mp3"
+     },
+     {
+      "de": "Du suchst dir selbst aus, womit du anfängst.",
+      "zh": "你自己挑要從哪一個開始。",
+      "gram": [
+       "aussuchen 是可分動詞：suchst … aus。dir = 給你自己（第3格），表示「自己選給自己」。",
+       "womit du anfängst：從句，動詞放最後（anfangen 在從句裡不分開）。womit = 用什麼、從什麼。",
+       "anfangen → du fängst an（a 變 ä）。"
+      ],
+      "audio": "audio/sched/d1210_0_1.mp3"
+     }
+    ],
+    "words": [
+     {
+      "de": "die Lernwerkstatt",
+      "zh": "學習工坊",
+      "ipa": "ˈlɛʁnˌvɛʁkʃtat",
+      "composed": true,
+      "note": "Lern = 學習，Werkstatt = 工坊",
+      "audio": "audio/sched/w_die_lernwerkstatt.mp3"
+     },
+     {
+      "de": "die Aufgabe",
+      "zh": "任務、作業",
+      "ipa": "ˈaʊ̯fˌɡaːbə",
+      "composed": false,
+      "note": "",
+      "audio": "audio/sched/w_die_aufgabe.mp3"
+     },
+     {
+      "de": "aussuchen",
+      "zh": "挑選",
+      "ipa": "ˈaʊ̯sˌzuːxn̩",
+      "composed": false,
+      "note": "",
+      "audio": "audio/sched/w_aussuchen.mp3"
+     },
+     {
+      "de": "selbst",
+      "zh": "自己",
+      "ipa": "zɛlpst",
+      "composed": false,
+      "note": "",
+      "audio": "audio/sched/w_selbst.mp3"
+     }
+    ]
+   },
+   {
+    "color": "blue",
+    "title": "Nächster Buchstabe · Mathelerntheke",
+    "zh": "認識下一個字母 · 繼續數學學習檯",
+    "original": "Einführung des nächsten Buchstaben. Weiter mit der Mathelerntheke.",
+    "originalZh": "介紹下一個字母。繼續做數學學習檯。",
+    "originalGram": [
+     "des nächsten Buchstaben：第2格。課本寫法是 Buchstabens，老師寫 Buchstaben，口語兩種都常見。",
+     "Weiter mit der Mathelerntheke：省略動詞的簡短寫法（= Wir machen weiter mit …）。mit + 第3格：die → der。"
+    ],
+    "originalAudio": "audio/sched/d1210_1_orig.mp3",
+    "titleAudio": "audio/sched/d1210_1_title.mp3",
+    "lines": [
+     {
+      "de": "Heute lernen wir einen neuen Buchstaben kennen.",
+      "zh": "今天認識一個新字母。",
+      "gram": [
+       "kennenlernen 是可分動詞：lernen … kennen。"
+      ],
+      "audio": "audio/sched/d1210_1_0.mp3"
+     },
+     {
+      "de": "Danach rechnen wir an der Mathelerntheke.",
+      "zh": "之後我們在數學學習檯算數。",
+      "gram": [
+       "Danach 放句首，動詞排第二：rechnen wir。"
+      ],
+      "audio": "audio/sched/d1210_1_1.mp3"
+     }
+    ],
+    "words": [
+     {
+      "de": "der Buchstabe",
+      "zh": "字母",
+      "ipa": "ˈbuːxˌʃtaːbə",
+      "composed": false,
+      "note": "",
+      "audio": "audio/sched/w_der_buchstabe.mp3"
+     },
+     {
+      "de": "die Mathelerntheke",
+      "zh": "數學學習檯",
+      "ipa": "ˈmatəˌlɛʁnteːkə",
+      "composed": true,
+      "note": "Mathe = 數學，Lerntheke = 學習檯",
+      "audio": "audio/sched/w_die_mathelerntheke.mp3"
+     },
+     {
+      "de": "rechnen",
+      "zh": "計算",
+      "ipa": "ˈʁɛçnən",
+      "composed": false,
+      "note": "",
+      "audio": "audio/sched/w_rechnen.mp3"
+     }
+    ]
+   },
+   {
+    "color": "green",
+    "title": "Helle und dunkle Kleidung",
+    "zh": "冬天穿淺色和深色的衣服",
+    "original": "Helle und dunkle Kleidung im Winter.",
+    "originalZh": "冬天的淺色和深色衣服。",
+    "originalGram": [
+     "hell = 淺色、亮；dunkel = 深色、暗。放在名詞前要加字尾：helle、dunkle（dunkel 去掉 e 再加 -e）。",
+     "die Kleidung = 衣服（不可數，陰性）。im Winter：im = in dem。整句沒有動詞，是課表的簡短寫法。",
+     "我推測是常識課在講：天黑得早，穿淺色衣服或反光條，車子比較容易看到你。"
+    ],
+    "originalAudio": "audio/sched/d1210_2_orig.mp3",
+    "titleAudio": "audio/sched/d1210_2_title.mp3",
+    "lines": [
+     {
+      "de": "Im Winter ist es früh dunkel.",
+      "zh": "冬天天黑得早。",
+      "gram": [
+       "Im Winter 放句首，動詞排第二：ist es。"
+      ],
+      "audio": "audio/sched/d1210_2_0.mp3"
+     },
+     {
+      "de": "Mit heller Kleidung sehen dich die Autos besser.",
+      "zh": "穿淺色衣服，車子比較看得到你。",
+      "gram": [
+       "mit heller Kleidung：mit + 第3格，沒有冠詞時形容詞加 -er。",
+       "dich = 你（第4格）。"
+      ],
+      "audio": "audio/sched/d1210_2_1.mp3"
+     },
+     {
+      "de": "Dunkle Kleidung sieht man im Dunkeln schlecht.",
+      "zh": "深色衣服在暗處很難看清楚。",
+      "gram": [
+       "im Dunkeln = 在暗處（形容詞當名詞用，大寫）。",
+       "man = 人們、大家。"
+      ],
+      "audio": "audio/sched/d1210_2_2.mp3"
+     }
+    ],
+    "words": [
+     {
+      "de": "hell",
+      "zh": "淺色的、亮的",
+      "ipa": "hɛl",
+      "composed": false,
+      "note": "",
+      "audio": "audio/sched/w_hell.mp3"
+     },
+     {
+      "de": "dunkel",
+      "zh": "深色的、暗的",
+      "ipa": "ˈdʊŋkl̩",
+      "composed": false,
+      "note": "",
+      "audio": "audio/sched/w_dunkel.mp3"
+     },
+     {
+      "de": "die Kleidung",
+      "zh": "衣服",
+      "ipa": "ˈklaɪ̯dʊŋ",
+      "composed": false,
+      "note": "",
+      "audio": "audio/sched/w_die_kleidung.mp3"
+     },
+     {
+      "de": "der Winter",
+      "zh": "冬天",
+      "ipa": "ˈvɪntɐ",
+      "composed": false,
+      "note": "",
+      "audio": "audio/sched/w_der_winter.mp3"
+     },
+     {
+      "de": "der Reflektor",
+      "zh": "反光片",
+      "ipa": "ʁeˈflɛktoːɐ̯",
+      "composed": false,
+      "note": "",
+      "audio": "audio/sched/w_der_reflektor.mp3"
+     }
+    ]
+   },
+   {
+    "color": "white",
+    "title": "Hausaufgabe",
+    "zh": "回家作業",
+    "original": "Hausaufgabe:",
+    "originalZh": "回家作業：（欄位目前是空的）",
+    "originalGram": [
+     "這次老師寫單數 Hausaufgabe（一項作業）；平常寫複數 Hausaufgaben。",
+     "冒號後面本來要填內容，現在是空的。"
+    ],
+    "originalAudio": "audio/sched/d1210_3_orig.mp3",
+    "titleAudio": "audio/sched/d1210_3_title.mp3",
+    "lines": [
+     {
+      "de": "Bei der Hausaufgabe steht noch nichts im Plan.",
+      "zh": "行程表上回家作業那一欄還沒有寫。",
+      "gram": [
+       "bei der Hausaufgabe：bei + 第3格（die → der）。",
+       "noch nichts = 還沒有任何東西。"
+      ],
+      "audio": "audio/sched/d1210_3_0.mp3"
+     }
+    ],
+    "words": [
+     {
+      "de": "die Hausaufgabe",
+      "zh": "回家作業（一項）",
+      "ipa": "ˈhaʊ̯sʔaʊ̯fˌɡaːbə",
+      "composed": false,
+      "note": "複數 die Hausaufgaben",
+      "audio": "audio/sched/w_die_hausaufgabe.mp3"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-12-11",
+  "label": "Freitag, 11. Dezember",
+  "zh": "週五 12/11",
+  "items": [
+   {
+    "color": "red",
+    "title": "Weihnachtstrainingsheft · Auftritt",
+    "zh": "聖誕練習本（數學和德文）· 準備全校集會的表演",
+    "original": "Weiterarbeit mit dem Weihnachtstrainingsheft. Gemischte Aufgaben Mathe und Deutsch. Wir üben für unseren Auftritt in der Schulversammlung.",
+    "originalZh": "繼續寫聖誕練習本，數學和德文的題目混在一起。我們練習在全校集會上的表演。",
+    "originalGram": [
+     "mit dem Weihnachtstrainingsheft：mit + 第3格（das Heft，中性）。",
+     "gemischt = 混合的。Gemischte Aufgaben：複數，沒有冠詞，形容詞加 -e。",
+     "üben für + 第4格：für unseren Auftritt（der Auftritt，陽性第4格 → unseren）。in der Schulversammlung：in + 第3格。"
+    ],
+    "originalAudio": "audio/sched/d1211_0_orig.mp3",
+    "titleAudio": "audio/sched/d1211_0_title.mp3",
+    "lines": [
+     {
+      "de": "In der Schulversammlung singen wir vor allen Kindern.",
+      "zh": "全校集會時我們在所有小朋友面前唱歌。",
+      "gram": [
+       "vor + 第3格（在…前面，地點）：vor allen Kindern。"
+      ],
+      "audio": "audio/sched/d1211_0_0.mp3"
+     },
+     {
+      "de": "Wir üben jeden Tag, damit es gut klappt.",
+      "zh": "我們每天練習，這樣才會表演得好。",
+      "gram": [
+       "damit = 為了（從句，動詞放最後：klappt）。",
+       "klappen = 順利（口語）。"
+      ],
+      "audio": "audio/sched/d1211_0_1.mp3"
+     }
+    ],
+    "words": [
+     {
+      "de": "das Weihnachtstrainingsheft",
+      "zh": "聖誕練習本",
+      "ipa": "ˈvaɪ̯naxtsˌtʁɛːnɪŋsˌhɛft",
+      "composed": true,
+      "note": "Weihnachten = 聖誕節，Training = 練習，Heft = 本子",
+      "audio": "audio/sched/w_das_weihnachtstrainingsheft.mp3"
+     },
+     {
+      "de": "gemischt",
+      "zh": "混合的",
+      "ipa": "ɡəˈmɪʃt",
+      "composed": false,
+      "note": "",
+      "audio": "audio/sched/w_gemischt.mp3"
+     },
+     {
+      "de": "der Auftritt",
+      "zh": "表演、上台",
+      "ipa": "ˈaʊ̯fˌtʁɪt",
+      "composed": false,
+      "note": "",
+      "audio": "audio/sched/w_der_auftritt.mp3"
+     },
+     {
+      "de": "die Schulversammlung",
+      "zh": "全校集會",
+      "ipa": "ˈʃuːlfɛɐ̯ˌzamlʊŋ",
+      "composed": true,
+      "note": "Schule = 學校，Versammlung = 集會",
+      "audio": "audio/sched/w_die_schulversammlung.mp3"
+     },
+     {
+      "de": "üben",
+      "zh": "練習",
+      "ipa": "ˈyːbn̩",
+      "composed": false,
+      "note": "",
+      "audio": "audio/sched/w_ueben.mp3"
+     }
+    ]
+   },
+   {
+    "color": "orange",
+    "title": "Religion",
+    "zh": "宗教課（Schneider 老師）",
+    "original": "Religion mit Frau Schneider",
+    "originalZh": "宗教課，老師是 Schneider 女士。",
+    "originalGram": [
+     "Religion = 宗教課（科目名稱，不加冠詞）。",
+     "mit Frau Schneider：mit + 第3格；名字前面的 Frau 不變。",
+     "沒有動詞，是課表的簡短寫法。"
+    ],
+    "originalAudio": "audio/sched/d1211_1_orig.mp3",
+    "titleAudio": "audio/sched/d1211_1_title.mp3",
+    "lines": [
+     {
+      "de": "Wir haben Religion.",
+      "zh": "我們有宗教課。",
+      "gram": [
+       "haben = wir 的現在式。科目名稱前面不加冠詞。"
+      ],
+      "audio": "audio/sched/d1211_1_0.mp3"
+     },
+     {
+      "de": "Die Lehrerin heißt Frau Schneider.",
+      "zh": "老師叫做 Schneider 女士。",
+      "gram": [
+       "die Lehrerin = 女老師。heißen = 叫做。"
+      ],
+      "audio": "audio/sched/d1211_1_1.mp3"
+     }
+    ],
+    "words": [
+     {
+      "de": "die Religion",
+      "zh": "宗教課",
+      "ipa": "ʁeliˈɡi̯oːn",
+      "composed": false,
+      "note": "",
+      "audio": "audio/sched/w_die_religion.mp3"
+     },
+     {
+      "de": "die Lehrerin",
+      "zh": "女老師",
+      "ipa": "ˈleːʁəʁɪn",
+      "composed": false,
+      "note": "",
+      "audio": "audio/sched/w_die_lehrerin.mp3"
+     }
+    ]
+   },
+   {
+    "color": "white",
+    "title": "Hausaufgaben",
+    "zh": "回家作業",
+    "original": "Hausaufgaben:",
+    "originalZh": "回家作業：（欄位目前是空的）",
+    "originalGram": [
+     "只有「Hausaufgaben」，是欄位標題：後面本來要填內容。",
+     "Hausaufgabe（單數）→ Hausaufgaben（複數，字尾加 -n）。"
+    ],
+    "originalAudio": "audio/sched/d1211_2_orig.mp3",
+    "titleAudio": "audio/sched/d1211_2_title.mp3",
+    "lines": [
+     {
+      "de": "Bei den Hausaufgaben steht noch nichts im Plan.",
+      "zh": "行程表上回家作業那一欄還沒有寫。",
+      "gram": [
+       "Bei den Hausaufgaben：bei + 第3格；複數的冠詞 die 變成 den。意思是「關於回家作業」。",
+       "Bei … 放在句首，動詞排第二：steht。stehen 在這裡是「寫著」。",
+       "noch nichts = 還沒有任何東西。im = in dem（在…裡面）：im Plan = 在行程表上。"
+      ],
+      "audio": "audio/sched/d1211_2_0.mp3"
+     },
+     {
+      "de": "Schau am Abend noch einmal nach.",
+      "zh": "晚上再看一次。",
+      "gram": [
+       "命令句（對 du）：schauen → schau。nachschauen 是可分動詞：nach 移到句尾。",
+       "am Abend = an dem Abend（在晚上，說時間用 am）。",
+       "noch einmal = 再一次。"
+      ],
+      "audio": "audio/sched/d1211_2_1.mp3"
+     }
+    ],
+    "words": [
+     {
+      "de": "die Hausaufgaben",
+      "zh": "回家作業（複數）",
+      "ipa": "ˈhaʊ̯sʔaʊ̯fˌɡaːbn̩",
+      "composed": false,
+      "note": "",
+      "audio": "audio/sched/w_die_hausaufgaben.mp3"
+     },
+     {
+      "de": "der Plan",
+      "zh": "計畫、行程表",
+      "ipa": "plaːn",
+      "composed": false,
+      "note": "",
+      "audio": "audio/sched/w_der_plan.mp3"
+     }
+    ]
+   }
+  ]
  }
 ];
